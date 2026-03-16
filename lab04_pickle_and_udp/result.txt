@@ -1,0 +1,14 @@
+=== Pickle сервер ===
+Pickle server listening on port 9090
+new client accepted ('127.0.0.1', 54321)
+received object: {'name': 'alice', 'n': 42}
+
+=== Pickle клиент ===
+echo {'name': 'alice', 'n': 42}
+
+=== UDP сервер ===
+UDP server listening on port 9091
+received from ('127.0.0.1', 54322) : hello udp
+
+=== UDP клиент ===
+echo hello udp
